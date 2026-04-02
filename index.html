@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NeuroQuiz Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<section id="profileScreen" class="screen active">
+  <h1>🧠 NeuroQuiz Pro</h1>
+  <input id="username" placeholder="Enter your name">
+  <button id="saveProfile">Continue</button>
+</section>
+
+<section id="startScreen" class="screen">
+  <h2>Select Difficulty</h2>
+
+  <div class="card-grid">
+    <div class="select-card active" data-value="easy">🟢 Easy</div>
+    <div class="select-card" data-value="medium">🟡 Medium</div>
+    <div class="select-card" data-value="hard">🔴 Hard</div>
+  </div>
+
+  <button id="startBtn">Start Quiz</button>
+</section>
+
+<section id="quizScreen" class="screen">
+  <div class="top-bar">
+    <div id="progressBar"></div>
+    <span id="timer">00:15</span>
+  </div>
+
+  <h2 id="question"></h2>
+  <div id="options"></div>
+
+  <div class="controls">
+    <button id="prevBtn">Prev</button>
+    <button id="nextBtn">Next</button>
+  </div>
+</section>
+
+<section id="resultScreen" class="screen">
+  <h1>🎉 Result</h1>
+
+  <div class="circle">
+    <span id="scoreCircle">0%</span>
+  </div>
+
+  <p id="performance"></p>
+  <p id="scoreText"></p>
+
+  <button id="restartBtn">Restart</button>
+</section>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>

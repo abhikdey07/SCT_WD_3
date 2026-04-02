@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(270deg,#6366f1,#22c55e,#0f172a);
+  background-size: 600% 600%;
+  animation: gradient 10s ease infinite;
+  z-index: -1;
+}
+
+@keyframes gradient {
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+}
+
+.screen.active { display: block; }
+
+/* UI */
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.card-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.select-card {
+  padding: 20px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.select-card.active {
+  background: #6366f1;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#progressBar {
+  height: 8px;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 10px;
+  flex: 1;
+  margin-right: 10px;
+}
+
+/* OPTIONS */
+.option {
+  background: rgba(255,255,255,0.15);
+  padding: 12px;
+  margin: 10px auto;
+  border-radius: 10px;
+  max-width: 400px;
+  cursor: pointer;
+}
+
+.option.selected {
+  background: #22c55e;
+}
+
+/* RESULT */
+.circle {
+  width: 150px;
+  height: 150px;
+  border: 10px solid #22c55e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+}
+#startBtn {
+  margin-top: 40px;
+  padding: 14px 30px;
+  font-size: 18px;
+}
